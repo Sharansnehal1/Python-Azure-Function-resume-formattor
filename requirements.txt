@@ -1,0 +1,9 @@
+azure-functions
+docxtpl
+python-docx
+openai
+PyPDF2
+opentelemetry-sdk
+azure-monitor-opentelemetry
+grpcio
+tiktoken
